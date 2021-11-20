@@ -1,1 +1,1 @@
-![](https://github.com/nglglhtr/confab-frontend/wiki)
+![](https://i.imgur.com/97PN6Re.png)
