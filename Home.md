@@ -1,1 +1,1 @@
-Welcome to the confab-frontend wiki!
+![](https://github.com/nglglhtr/confab-frontend/wiki)
